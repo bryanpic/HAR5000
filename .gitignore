@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# Logs
+*.log
+
+# Data
+*.xlsx
+*.csv
+.airdna_browser_profile/
+
+# OS
+.DS_Store
+

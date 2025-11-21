@@ -1,0 +1,4 @@
+pandas==2.3.3
+playwright==1.56.0
+openpyxl==3.1.5
+
